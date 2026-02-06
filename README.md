@@ -1,16 +1,15 @@
 # 💫 About Me:
 🔭 I’m currently working on Full-Stack Web Development and Software Engineering projects.<br>
-👯 I’m looking to collaborate on Full-Stack, Backend, Frontend, REST APIs, and real-world application development projects.<br>
-🤝 I’m looking for help with system design, scalable architectures, performance optimization, and advanced backend concepts.<br>
-🌱 I’m currently learning advanced JavaScript, backend frameworks, and database optimization.<br>
-⚡ Fun fact: I enjoy building complete end-to-end applications and turning ideas into working products.
+👯 I’m looking to collaborate on Full-Stack, Web Applications, REST APIs, and real-world software development projects.<br>
+🤝 I’m looking for help with system design, scalable backend architectures, and performance optimization.<br>
+🌱 I’m currently learning advanced JavaScript, backend frameworks, and database design.<br>
+⚡ Fun fact: I enjoy building complete end-to-end applications and solving real-world problems through code.
 
 ---
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]](https://www.linkedin.com/in/sarthak-jambe-77b882272/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/YOUR-INSTA)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yourmail@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-jambe-77b882272/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sarthakjambe16@gmail.com)
 
 ---
 
@@ -33,8 +32,8 @@
 ![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### ⚙ Tools & Platforms
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/visual%20studio%20code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
@@ -46,7 +45,7 @@
 
 ---
 
-### ✍️ Random Dev Quote
+### ✍️ Developer Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
